@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>억까 - Unfair</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="book-container">
+        <nav class="navigation">
+            <button id="prevBtn" class="nav-btn" disabled>&lt;</button>
+            <span class="page-indicator">Page <span id="currentPage">1</span> / 5</span>
+            <button id="nextBtn" class="nav-btn">&gt;</button>
+        </nav>
+
+        <main id="content">
+            <section id="page1" class="page active">
+                <canvas id="canvas1"></canvas>
+                <div class="overlay">
+                    <h1>THE BALANCE</h1>
+                    <p class="commentary">"Everything was fair."</p>
+                </div>
+            </section>
+
+            <section id="page2" class="page">
+                <canvas id="canvas2"></canvas>
+                <div class="overlay">
+                    <h1>THE TILT</h1>
+                    <p class="commentary">"Then it shifted."</p>
+                </div>
+            </section>
+
+            <section id="page3" class="page">
+                <canvas id="canvas3"></canvas>
+                <div class="overlay">
+                    <h1>THE BREAK</h1>
+                    <p class="commentary">"Unfair."</p>
+                </div>
+            </section>
+
+            <section id="page4" class="page">
+                <canvas id="canvas4"></canvas>
+                <div class="overlay">
+                    <h1>THE STRUGGLE</h1>
+                    <p class="commentary">"Why me?"</p>
+                </div>
+            </section>
+
+            <section id="page5" class="page">
+                <canvas id="canvas5"></canvas>
+                <div class="overlay">
+                    <h1>THE ACCEPTANCE</h1>
+                    <p class="commentary">"억까."</p>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
